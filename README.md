@@ -1,4 +1,4 @@
-# OFFBEAT Coffee — Self-Service Kiosk UI Concept
+# OFFBEAT Coffee - Self-Service Kiosk UI Concept
 
 A two-screen **UI/UX design concept** for a self-service coffee ordering kiosk.
 
